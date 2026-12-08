@@ -7,27 +7,33 @@ CRATES="
 	adler2@2.0.1
 	aead@0.5.2
 	aes@0.8.4
+	aes@0.9.4
 	aes-gcm@0.10.3
 	aes-gcm-siv@0.11.1
 	beef@0.5.2
-	block-buffer@0.10.4
-	block-padding@0.3.3
-	blowfish@0.9.1
+	block-buffer@0.12.2
+	block-padding@0.4.2
+	blowfish@0.10.0
 	byteorder@1.5.0
-	cbc@0.1.2
-	cfb-mode@0.8.2
+	cbc@0.2.1
+	cfb-mode@0.9.1
 	cfg-if@1.0.4
 	chacha20@0.9.1
 	chacha20poly1305@0.10.1
 	cipher@0.4.4
+	cipher@0.5.2
+	const-oid@0.10.3
+	cpubits@0.1.1
 	cpufeatures@0.2.17
+	cpufeatures@0.3.1
 	crc32fast@1.5.0
 	crypto-common@0.1.7
+	crypto-common@0.2.2
 	ctr@0.9.2
 	deranged@0.5.8
-	digest@0.10.7
-	dns-lookup@2.1.1
-	ecb@0.1.2
+	digest@0.11.3
+	dns-lookup@4.0.2
+	ecb@0.2.1
 	errno@0.3.14
 	flate2@1.1.9
 	fnv@1.0.7
@@ -36,9 +42,11 @@ CRATES="
 	getrandom@0.2.17
 	getrandom@0.3.4
 	ghash@0.5.1
+	hybrid-array@0.4.15
 	inout@0.1.4
+	inout@0.2.6
 	lazy_static@1.5.0
-	libc@0.2.186
+	libc@0.2.191
 	log@0.4.33
 	logos@0.15.1
 	logos-codegen@0.15.1
@@ -46,7 +54,7 @@ CRATES="
 	md5@0.8.0
 	miniz_oxide@0.8.9
 	num-conv@0.2.2
-	ofb@0.6.1
+	ofb@0.7.1
 	opaque-debug@0.3.1
 	poly1305@0.8.0
 	polyval@0.6.2
@@ -66,7 +74,7 @@ CRATES="
 	semver@1.0.28
 	serde_core@1.0.228
 	serde_derive@1.0.228
-	sha2@0.10.9
+	sha2@0.11.3
 	signal-hook@0.3.18
 	signal-hook-registry@1.4.8
 	simd-adler32@0.3.9
@@ -88,17 +96,7 @@ CRATES="
 	winapi-i686-pc-windows-gnu@0.4.0
 	winapi-x86_64-pc-windows-gnu@0.4.0
 	windows-link@0.2.1
-	windows-sys@0.60.2
 	windows-sys@0.61.2
-	windows-targets@0.53.5
-	windows_aarch64_gnullvm@0.53.1
-	windows_aarch64_msvc@0.53.1
-	windows_i686_gnu@0.53.1
-	windows_i686_gnullvm@0.53.1
-	windows_i686_msvc@0.53.1
-	windows_x86_64_gnu@0.53.1
-	windows_x86_64_gnullvm@0.53.1
-	windows_x86_64_msvc@0.53.1
 	wit-bindgen@0.57.1
 	zerocopy@0.8.52
 	zerocopy-derive@0.8.52
