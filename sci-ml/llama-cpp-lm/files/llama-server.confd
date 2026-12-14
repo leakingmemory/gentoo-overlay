@@ -1,0 +1,15 @@
+# /etc/conf.d/llama-server
+
+# Arguments passed to llama-server. Without -m it runs in router mode and
+# serves every GGUF file in --models-dir, loading models on demand.
+# See /usr/share/doc/llama-cpp-lm-*/ for all options (server README).
+LLAMA_SERVER_ARGS="--host 127.0.0.1 --port 9931 --models-dir /var/lib/llama/models --models-max 1"
+
+# Optional file with API keys, one per line (must be readable by LLAMA_USER).
+#LLAMA_API_KEY_FILE="/etc/llama/api-keys"
+
+# Account the server runs as. It needs the video/render groups for GPU access.
+#LLAMA_USER="llama"
+#LLAMA_GROUP="llama"
+
+#LLAMA_LOGDIR="/var/log/llama"

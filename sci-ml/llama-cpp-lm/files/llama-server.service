@@ -1,0 +1,28 @@
+[Unit]
+Description=llama.cpp inference server
+After=network.target
+
+[Service]
+Type=simple
+User=llama
+Group=llama
+WorkingDirectory=/var/lib/llama
+Environment=HOME=/var/lib/llama
+# Override with 'systemctl edit llama-server' (clear ExecStart= first)
+ExecStart=/usr/bin/llama-server --host 127.0.0.1 --port 9931 --models-dir /var/lib/llama/models --models-max 1
+Restart=on-failure
+
+# Hardening; GPU device nodes stay accessible (no PrivateDevices)
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/lib/llama
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target
